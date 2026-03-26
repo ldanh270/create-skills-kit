@@ -1,0 +1,17 @@
+{
+	"name": "create-skills-kit",
+	"version": "1.0.0",
+	"description": "CLI installer for skills kit",
+	"main": "index.js",
+	"type": "module",
+	"bin": {
+		"create-skills-kit": "./bin/cli.js"
+	},
+	"dependencies": {
+		"@clack/prompts": "^1.1.0",
+		"degit": "^2.8.4",
+		"fs-extra": "^11.2.0",
+		"picocolors": "^1.0.0",
+		"prompts": "^2.4.2"
+	}
+}
