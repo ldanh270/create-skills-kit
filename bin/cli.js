@@ -149,7 +149,7 @@ async function main() {
 	// Tự động thêm vào gitignore (không in log ra ngoài)
 	updateGitignore(selectedIDEs);
 
-	outro(pc.green("Done! Agent skills are ready in your project. 🚀"));
+	outro(pc.green("Done! Agent skills are ready in your project."));
 }
 
 main();
